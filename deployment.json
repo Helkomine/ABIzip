@@ -13,6 +13,31 @@
             "chain": "Sepolia",
             "chainId": 11155111,
             "txHash": "0xc187fa62d8a9ee6b356fcf5cd44d6d9cd2e742817d31850482624bbf65fa196a"
+        },
+        {
+            "chain": "Polygon Mainnet",
+            "chainId": 137,
+            "txHash": "0xe433e03b1fe5b32f4629ba527b6ab757ac5bff1b9665690540c6c2feb17e2c82"
+        },
+        {
+            "chain": "Optimism Mainnet",
+            "chainId": 10,
+            "txHash": "0x7ea4416b8b3a50e9594b005d48feda9e8222bb200e04ef87373b4499cc08a127"
+        },
+        {
+            "chain": "Unichain Mainnet",
+            "chainId": 130,
+            "txHash": "0x39505b78aafbbaf1ea6f44d0bfad6d90f2424dd6801a697933668dcee60b692f"
+        },
+        {
+            "chain": "Gnosis Mainnet",
+            "chainId": 100,
+            "txHash": "0x8a87265f56463e628b429ff546885e4fa3fe658630f84700d94b65ac052efad9"
+        },
+        {
+            "chain": "Polygon Amoy",
+            "chainId": 80002,
+            "txHash": "0x1b52ffe3cbef0113c4b6c9fdf9b9955d6775c1a05be589da78c73532f85719b9"
         }
     ]
 }
